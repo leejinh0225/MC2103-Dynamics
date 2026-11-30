@@ -1,0 +1,28 @@
+YouTube transcript
+Video ID: U7s0-6vpdb0
+Language: en
+Captions: auto-generated
+
+[0:00] [Music]
+[0:04] foreign
+[0:12] [Music]
+[0:17] this week we studied impulse and
+[0:19] momentum principle for rigid bodies in
+[0:22] 2D space
+[0:24] in-person momentum principle describes
+[0:26] the motion of rigid bodies using
+[0:28] in-person momentum
+[0:31] during Collision of free objects
+[0:33] momentum is conserved
+[0:36] depending on coefficient of restitution
+[0:38] Collision can be perfectly plastic
+[0:41] perfectly elastic or somewhere between
+[0:44] these two
+[0:46] next week we'll examine the gyroscopic
+[0:49] motion
+[0:50] complete kinematics and kinetics of
+[0:52] gyroscope will be studied
+[0:55] interesting phenomena including
+[0:57] precession will be studied
+[1:00] see you next time all right
+[1:04] [Music]

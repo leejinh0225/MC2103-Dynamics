@@ -1,0 +1,161 @@
+YouTube transcript
+Video ID: LRRhEGu98ss
+Language: en
+Captions: auto-generated
+
+[0:00] [Music]
+[0:04] foreign
+[0:12] [Music]
+[0:17] as you can see in this figure we have a
+[0:20] baseball and the pet so you can clearly
+[0:24] see that they will collide soon
+[0:27] and
+[0:30] if you play the pool then the ball will
+[0:32] hit the other balls and so we will we
+[0:36] actually have a lot of experiences like
+[0:37] this too
+[0:39] so when the two rigid parties Collide
+[0:42] they typically use principle of angular
+[0:44] momentum angular in-person momentum so
+[0:48] we often also use linear or in-person
+[0:51] momentum principles
+[0:54] which is usually uh used for the
+[0:58] particles
+[1:00] so as I said before so we actually we
+[1:05] usually have three different uh ways of
+[1:08] describing the motion
+[1:10] and for Collision or impact we will use
+[1:14] in-person momentum
+[1:16] then when do we use in-person moment in
+[1:18] principle it is actually well well
+[1:20] suited to the solution of problems
+[1:23] involving time and velocity
+[1:26] but it's a only practical uh
+[1:30] practicable method for problems
+[1:33] involving impressive forces and impacts
+[1:39] so if we have multiple forces
+[1:44] I mean I'm sorry if we have multiple uh
+[1:48] points here and then we have
+[1:51] motion then we can compute the momentum
+[1:54] of
+[1:56] and also we can consider all the first
+[1:58] components acting on this system then we
+[2:01] can see that the momentum will change
+[2:04] like this
+[2:10] the momentum or the momenta of the
+[2:12] particles of the system may be reduced
+[2:15] to a vector form which is attached to
+[2:18] the mess Center which is equal to the
+[2:21] sum of this one so total linear momentum
+[2:25] is the same as MV where the V is
+[2:29] velocity Vector of Mass center
+[2:34] and we also have the couple all the
+[2:37] moment which is actually uh equal to the
+[2:40] sum of their moments about the mass
+[2:42] Center in this way
+[2:46] so here we have this r
+[2:49] uh cross-producted
+[2:52] to linear momentum in this case
+[2:57] that's how angular momentum is
+[2:59] determined
+[3:03] and so for the planar motion of rigid
+[3:06] slab like this
+[3:08] or widget body which is symmetrical
+[3:11] about the reference plane
+[3:16] angular momentum is actually the same as
+[3:19] I times
+[3:21] Omega
+[3:24] and if we look at each individual
+[3:27] particles like this one in the rigid
+[3:29] body and we if we sum all the moment
+[3:34] momentum of each particle then that can
+[3:38] be represented with the simple uh
+[3:41] expression of linear momentum at the
+[3:44] math Center and then also angular
+[3:47] momentum about the mess Center
+[3:50] for plane motion problems we can draw
+[3:54] in-person momentum diagram like this
+[3:57] which is very similar to Free by diagram
+[3:59] so so that means
+[4:02] so any we have initial momentum and we
+[4:05] have inputs and if you add those two
+[4:08] then we have final momentum
+[4:13] and this leads to three equations of
+[4:16] motion for the rigid body the uh the
+[4:19] first two
+[4:20] uh is actually uh
+[4:24] X Y interactions from from linear
+[4:28] momentum in F and the last one is about
+[4:31] the angular momentum and
+[4:35] um
+[4:36] in in G direction or in other words just
+[4:39] the scalar value
+[4:44] here's an example so we have a bar
+[4:48] here that is free to rotate about this
+[4:51] Pivot Point a and we also have a ball
+[4:55] which is about to hit the end of the VAR
+[4:58] here there's a spear s hits a stationary
+[5:02] bar a b and it sticks to it so after the
+[5:05] Collision it will stick to it here then
+[5:09] we can draw the in-person momentum
+[5:11] diagram for the pole and the power
+[5:13] separately uh time one is immediately
+[5:17] before the impact and time Q is
+[5:20] immediately after the impact
+[5:23] so let's draw the in-person momentum
+[5:26] diagram individually
+[5:28] or separately for each body
+[5:32] foreign
+[5:34] so for the ball we have initial momentum
+[5:38] because it has velocity
+[5:41] and due to the Collision or impact it
+[5:44] will experience inputs
+[5:47] and after that our impact it will have
+[5:49] changes in the velocity
+[5:53] so this is the moment the imperson
+[5:54] momentum diagram for the sphere
+[6:01] so if we have power here the bar doesn't
+[6:03] move so initially we it doesn't have a
+[6:08] angular velocity and also the linear
+[6:10] velocity at the center so we can just
+[6:12] compute I Omega and also MV at the
+[6:17] center
+[6:21] and well since we are just looking at
+[6:25] the bars in person momentum diagram
+[6:29] actually we don't have this part
+[6:32] okay
+[6:33] and due to Collision
+[6:36] the bar will experience this inverse
+[6:43] and also this impulse is also affecting
+[6:46] the Spears
+[6:48] movement and also it changes the
+[6:51] momentum of the sphere and as a result
+[6:55] the part will uh experience
+[6:59] movement in that direction so it will
+[7:01] have both
+[7:02] mrr Prime and also I Omega Prime
+[7:11] it's also useful to consider the case
+[7:13] when uh
+[7:16] there exists or axis rotation which is
+[7:19] fixed
+[7:20] okay so in that case other than the best
+[7:24] center applying the moment equation or
+[7:27] applying angular momentum about this
+[7:32] fixed axis is more convenient
+[7:35] and now in that case I Omega
+[7:39] here I is I about 0.0 so IO Omega is the
+[7:43] same as I plus r m r squared
+[7:48] here this eye is about the mess Center
+[7:55] then equating the moments of the moment
+[7:58] the old angular moment and the impulse
+[8:01] is about 0.0 6.0 we have
+[8:05] this um impressive momentum principle
+[8:08] equation
+[8:11] so in that case when you have fixed
+[8:13] point then you can finally have one
+[8:15] single equation uh that will do most of
+[8:19] the problems okay in that case so the
+[8:22] pin force is on at Point O now
+[8:26] contribute to contribute no moment to
+[8:30] the equation which is obvious right
+[8:32] [Music]

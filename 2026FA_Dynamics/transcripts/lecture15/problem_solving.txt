@@ -1,0 +1,483 @@
+YouTube transcript
+Video ID: DiznsXnjwpg
+Language: en
+Captions: auto-generated
+
+[0:00] [Music]
+[0:04] foreign
+[0:12] [Music]
+[0:17] problems
+[0:22] so we are given
+[0:24] gears
+[0:26] which are missing together so determine
+[0:30] the time and
+[0:32] the tangential Force
+[0:35] so the system is at rest
+[0:37] when a moment of m equals 6 Newton meter
+[0:42] is applied to gear B so the gear B is
+[0:45] here
+[0:46] and the moment is applied here maybe the
+[0:49] electrical motor is connected here maybe
+[0:52] and neglecting the friction determine
+[0:54] the time required for gear B this B
+[0:59] which is an angular velocity of 600 RPM
+[1:05] and the tangential force exerted by gear
+[1:08] B on gear a this Force here
+[1:13] um
+[1:15] gear a may not have any other external
+[1:18] forces applied but it has inertial Force
+[1:22] so
+[1:23] um
+[1:24] so you have to consider both integer and
+[1:27] inertia interaction forces okay
+[1:32] so to solve this problem let's look at
+[1:34] the strategies here considering each
+[1:37] gear separately so we can
+[1:41] consider each gear individually and
+[1:44] apply the moment in person momentum
+[1:46] principle
+[1:48] and then we can solve for the angular
+[1:50] momentum equation for two gears
+[1:53] simultaneously
+[1:55] to for the unknown time and tangential
+[1:59] Force
+[2:00] so let's apply the in-person momentum
+[2:05] principle separately
+[2:09] for each gear
+[2:11] okay so this is the large one a
+[2:16] so initially it was Zero it wasn't
+[2:19] rotating so the momentum is zero
+[2:22] and then remember so there are several
+[2:25] Force components the first one is
+[2:28] the reaction force it here
+[2:33] at the pin and another one is the
+[2:36] messing the matching Force here due to
+[2:39] uh krb
+[2:41] and as a result we'll uh the curable
+[2:45] experience motion and so angular
+[2:47] momentum
+[2:49] will be generated
+[2:52] and the same ideas apply to gear B so
+[2:56] for gear B initially we have zero in our
+[2:59] angular momentum uh
+[3:01] and now we also have uh in
+[3:05] the machine Force interaction Force in
+[3:08] this direction and then the reaction
+[3:11] force at the PIN
+[3:12] also we have some external uh torque or
+[3:17] the moment provided for example provided
+[3:20] by electrical motor so we have this part
+[3:24] and as a result we have
+[3:27] uh motion or movement of the krp so so
+[3:33] that means we have angular momentum
+[3:34] after moment
+[3:37] so let's write the equations so for a so
+[3:41] we have this equation
+[3:43] okay we don't know the force and also we
+[3:47] don't know the time
+[3:49] but we're just simply assuming that the
+[3:51] force is constant throughout that uh
+[3:54] interaction time
+[3:56] and we have that our time variable there
+[3:59] and the radius is this much
+[4:02] inertia is already known and Omega is
+[4:08] known because that's provided in the
+[4:11] problems we want to find uh
+[4:18] we want to solve this problem when the
+[4:20] angular velocity is 600 RPM so that's
+[4:23] why we have this value
+[4:25] and we can also Drive the equations for
+[4:29] here B
+[4:30] and add all the force components and
+[4:33] moments there and we have this part
+[4:37] and so we have this equation
+[4:40] and since we have two equations
+[4:42] and two unknowns right
+[4:45] two unknowns f t and f t
+[4:52] okay then we can solve for this unknown
+[4:56] variables since we have two equations
+[5:00] right so we solve the problem and
+[5:02] actually if we look at the previous list
+[5:05] of the problem the answer is the same
+[5:08] the difference is that in the previous
+[5:10] method we were asked to find the number
+[5:13] of revolutions but in this case we were
+[5:16] asked to find the time
+[5:18] and what you're asked to find will often
+[5:22] depend or determine the best approach to
+[5:25] use when solving a problem for example
+[5:28] it can be impossible momentum principle
+[5:30] or work and energy principle
+[5:33] or f equals m a
+[5:36] now let's look at simple problem number
+[5:38] two
+[5:39] determine the time and the linear and
+[5:41] angular velocities
+[5:43] so we have a sphere a ball here uniform
+[5:46] sphere of mass m and radius r
+[5:51] is projected along a rough horizontal
+[5:55] surface rough horizontal surface means
+[5:57] that we have friction right
+[6:07] with linear velocity of V1 and no
+[6:11] angular velocity
+[6:13] and the friction or coefficient of
+[6:16] kinetic friction is Mu K so this is Mu
+[6:20] okay
+[6:21] then determine a the time T2 at which
+[6:25] the sphere will start rolling
+[6:28] two
+[6:29] linear and angular velocities of the
+[6:32] sphere at that time
+[6:34] remember so initially so we have V2
+[6:39] velocity but there is no spin at all so
+[6:41] that means when the pole is in contact
+[6:43] with the
+[6:45] with the ground
+[6:47] the ball will experience sleeping at the
+[6:50] contact
+[6:51] but as it slips the force will the
+[6:55] friction force will try to make this
+[6:58] spear to spin
+[7:00] and there's this spin speed increases
+[7:03] then eventually
+[7:05] this ball will start rolling
+[7:09] so we want to find that time
+[7:12] so strategy apply uh principle in-person
+[7:16] momentum to find the variation of linear
+[7:19] and angular velocities with time
+[7:21] and also relate the linear and angular
+[7:24] velocities when the Spheres stop sliding
+[7:29] by noting that the velocity of of the
+[7:32] point of contact is zero that's actually
+[7:35] that is the rolling condition
+[7:43] substitute the linear and angular
+[7:45] velocities and solve for the time
+[7:49] and then evaluate the linear angular
+[7:51] velocities at that time
+[7:53] so let's look at
+[7:55] the system and let's draw the inputs and
+[7:58] momentum diagram so initially we have
+[8:01] non-zero plus linear velocity about zero
+[8:05] uh angular velocity and so we have
+[8:07] momentum
+[8:09] total momentum
+[8:11] and then we also have all the forces
+[8:14] weight
+[8:15] and friction and also normal force in an
+[8:19] Azure result
+[8:21] we have changes in momentum linear
+[8:24] momentum and angular momentum
+[8:27] so in terms of y direction we have only
+[8:30] uh
+[8:32] weight and normal force and we don't
+[8:35] have any other acceleration in or
+[8:37] velocity in y direction so we have this
+[8:40] in the next direction we have friction
+[8:43] Force
+[8:45] and
+[8:47] um
+[8:48] linear velocity linear momentum is this
+[8:51] one and also linear momentum after
+[8:55] um
+[8:56] the sliding is this one
+[9:00] we are assuming that f is constant so
+[9:02] that's why
+[9:04] inverse due to f
+[9:09] if this is time t
+[9:11] and this area itself is in place
+[9:16] that's why we have this expression
+[9:18] okay
+[9:23] and also this F itself is friction due
+[9:27] to
+[9:29] foreign
+[9:36] what about the moment
+[9:40] angular uh
+[9:42] motion so if we consider the moment
+[9:46] about mess Center
+[9:49] then all forces or a moment to two
+[9:53] forces are actually this
+[9:56] because
+[9:57] these two forces pass through the center
+[10:00] and so only this friction force is
+[10:02] affecting the impulse
+[10:06] angular impressed actually so we have
+[10:08] this part and initially angular momentum
+[10:12] is zero but afterwards we have some
+[10:15] angular momentum there so we can equate
+[10:17] for this two and we can find Omega 2
+[10:20] this way
+[10:25] then now apply the in-person momentum uh
+[10:29] principle to find the variation of
+[10:31] linear angular momentum with time then
+[10:34] relate linear and angular velocities
+[10:37] when the sphere stops sliding
+[10:41] okay
+[10:44] and to do that we just substitute for
+[10:46] the linear and angular velocities and
+[10:49] then solve for the time at which the
+[10:52] sliding happens so what is what does
+[10:55] that mean
+[10:56] what is the relationship between linear
+[10:58] velocity and angular velocity linear
+[11:00] velocity and angular velocity will be
+[11:03] this one when
+[11:09] rolling happens
+[11:14] so
+[11:16] by just assuming that the ruling happens
+[11:18] at some time you just plug this
+[11:20] relationship uh to the previous
+[11:22] equations
+[11:24] and if you do it then you can find
+[11:28] time
+[11:29] in terms of V1 which is already given
+[11:32] from the problem okay so we we found
+[11:35] those values
+[11:37] and also in our angular velocity can be
+[11:40] computed in a similar way
+[11:43] then all we have to do is you just plug
+[11:45] time information in the previous
+[11:47] equations and since we are already given
+[11:50] V1 from the problems then we can simply
+[11:53] find V2 and Omega 2.
+[12:02] and the answer is actually the same as
+[12:04] the one that we saw in the previous
+[12:06] weeks
+[12:10] let's do the sample problem number three
+[12:16] determine the angular velocity and the
+[12:20] energy lost so if you see the system
+[12:23] here we have two
+[12:25] spear or two Ball but that's connected
+[12:27] by a wire
+[12:29] okay and then the whole system is
+[12:32] rotating
+[12:33] in some way
+[12:35] and if the wire is cut somehow
+[12:39] then
+[12:40] this will move a slight to the outside
+[12:44] all the way to the end and then it will
+[12:48] collide with this end
+[12:51] and due to that Collision
+[12:53] we may lost we may lose energy so then
+[12:56] what is uh energy loss due to the
+[13:00] collision and also what is the angular
+[13:01] velocity at the point
+[13:04] okay
+[13:06] two solid spheres are mounted on
+[13:09] spinning Horizon horizontal rod and it's
+[13:13] shown and we are given some information
+[13:15] radius mass and more inertia angular
+[13:19] velocity and the pole are held together
+[13:22] by a string which is suddenly cut as I
+[13:27] said and so we want to find the angular
+[13:29] velocity of the rod
+[13:30] this whole thing after the ball has
+[13:33] moved to a prime and B Prime that means
+[13:39] when
+[13:41] the Collision happened and also the
+[13:44] energy lost due to the plastic impact of
+[13:47] the spear and stops
+[13:54] so how do you solve this problem so
+[13:56] observing that none of the external
+[13:59] forces produce a moment about the y-axis
+[14:02] so actually we don't have any external
+[14:04] forces all forces are internal and the
+[14:07] interactive forces
+[14:09] and then the angular momentum is
+[14:10] conserved
+[14:14] you create the initial and final angular
+[14:16] momenta and so for the final angular
+[14:18] velocity
+[14:20] the energy loss due to the plastic
+[14:23] impact is equal to the changes of
+[14:25] kinetic energy
+[14:28] so
+[14:31] let's look at the impulsive momentum
+[14:33] diagram
+[14:35] observing that none of the external
+[14:37] forces produce a moment about the y-axis
+[14:41] this is y-axis the angular momentum is
+[14:44] conserved
+[14:45] okay
+[14:47] so we have initial movement which is
+[14:50] this one
+[14:53] and then
+[14:56] all Force components we can see is
+[14:59] the reaction force at the PIN
+[15:06] and even even though when there is a
+[15:08] collision between the rod and
+[15:12] uh
+[15:16] between the rod and the ball here
+[15:19] actually they uh is actually just these
+[15:23] are the interaction forces and we don't
+[15:25] have to worry about uh those because
+[15:27] they will cancel out
+[15:30] so
+[15:31] let's look at uh angular momentum about
+[15:36] Point mesh Center uh or at the Pivot
+[15:40] Point here
+[15:41] or why
+[15:43] so in that case we don't have any forces
+[15:47] or inputs
+[15:49] contributing to the changes of momentum
+[15:52] because uh reaction forces here are
+[15:56] actually passing through this point so
+[15:58] actually we don't have that
+[16:00] we don't have any contributing for uh
+[16:02] inputs so then
+[16:05] this part is
+[16:07] angular momentum before and this part is
+[16:11] angular momentum after
+[16:17] so this part is the whole rods uh
+[16:21] angular momentum
+[16:23] and this part is
+[16:26] two balls
+[16:28] and the same idea applies for uh for
+[16:32] this one
+[16:33] at time two
+[16:35] then by equating these two we can
+[16:38] express
+[16:39] Omega 2 in terms of Omega one uh like in
+[16:42] this way
+[16:44] since we are given Omega 1 which is six
+[16:47] radian per second and uh
+[16:51] which is 0.4 we can find
+[16:55] Omega 2.
+[16:58] so this is given Excel
+[17:03] then what is the energy lost due to the
+[17:06] plastic impact
+[17:07] it is actually equal to the changes of
+[17:09] kinetic energy of the system so let's
+[17:12] look at that
+[17:14] the kinetic energy is
+[17:16] um
+[17:20] translation apart and rotation apart
+[17:23] for for the ball and also the
+[17:26] translation rotational part of the rod
+[17:29] okay and so we have this equation and
+[17:32] initially our energy was this much and
+[17:36] after the collision and impact now the
+[17:40] energy is kinetic energy is decimals so
+[17:43] we can clearly see that there is a big
+[17:45] difference right
+[17:47] so this is the energy lost due to the
+[17:49] equation
+[17:54] so as expected when the Spheres move
+[17:57] outward the angular velocity of the
+[17:59] system decreases which is obvious right
+[18:04] because the total equivalent uh moment
+[18:08] inertia increases then the angular
+[18:11] velocity has to decrease and this is
+[18:15] similar to the ice skater who draws the
+[18:18] who draws her arms outward to reduce her
+[18:21] angular speed
+[18:24] now let's solve a sample problem number
+[18:27] four
+[18:28] determine the angular velocity
+[18:30] and velocity of the sphere for the given
+[18:35] system we saw this system this example
+[18:37] before right
+[18:39] so we have two kilograms beer here and
+[18:43] the initial velocity was 5 meter per
+[18:45] second
+[18:46] and it strikes lower end of the rod
+[18:49] which is eight kilo
+[18:52] Rod is hinged at a this point and
+[18:55] initially at rest
+[18:57] the coefficient to restitution is
+[19:01] 0.8 so now uh the ball doesn't stick to
+[19:05] the bar
+[19:07] which was the case in the previous
+[19:08] example
+[19:10] what we have now a question of
+[19:13] restitution
+[19:16] which is greater than zero
+[19:21] determine the angular velocity of the
+[19:23] rod and also the velocity of the sphere
+[19:25] immediately after the impact
+[19:30] then how do you solve this problem
+[19:31] consider the spear and Rod as just
+[19:34] single system
+[19:36] and apply the principle of work in our
+[19:38] principle of in-person momentum
+[19:42] and the moment about Point O here
+[19:47] and moment uh momentum and inputs
+[19:50] provide relationship between uh final
+[19:53] angular velocity of the rod and velocity
+[19:56] of the sphere
+[19:58] okay
+[20:00] and define the definition of the
+[20:02] coefficient restitution provides the
+[20:04] second relationship so we're going to
+[20:06] use that relationship
+[20:08] and so for some of the two relationships
+[20:11] simultaneously to get the angular
+[20:13] velocity and building and velocity of
+[20:15] the sphere
+[20:17] so now let's apply important momentum
+[20:20] principle to the
+[20:21] system
+[20:23] of these two objects
+[20:28] as you can see
+[20:30] since the spear and the rod is
+[20:32] interacting and the inputs due to this
+[20:36] interaction is actually cancel out so we
+[20:39] don't see that we don't see them in the
+[20:42] equation
+[20:43] and we also have two interaction forces
+[20:45] but they are actually not contributing
+[20:47] to the momentum because it passes
+[20:50] through point a
+[20:53] then the momentum the angular momentum
+[20:57] before and after Collision is conserved
+[21:00] and so we can write out the equation in
+[21:02] this way
+[21:05] velocity of Rod after the impact is also
+[21:09] it has to satisfy this equation so we
+[21:12] have this
+[21:13] moment we energize also usually computed
+[21:17] in this way for the rod
+[21:24] then now we can solve for the equations
+[21:26] and finally we have one equation that
+[21:30] relates velocity of the sphere and also
+[21:34] the angular velocity of the rod
+[21:40] now let's use the idea of a coefficient
+[21:45] of restitution
+[21:46] so
+[21:48] using the definition of coefficient of
+[21:50] restitution we can relate velocity this
+[21:53] velocities in this way
+[21:56] since now we have two equations
+[21:58] and two unknowns you can solve for Omega
+[22:01] and
+[22:02] velocity of the sphere
+[22:04] so we have this result
+[22:09] so what we did so far is we just
+[22:12] considered the spear and and the rod as
+[22:15] a single system and we applied the
+[22:17] in-person momentum principle
+[22:20] then the moments about point a is quite
+[22:23] convenient because
+[22:25] um
+[22:26] uh so we we didn't have to worry about
+[22:29] all the reaction forces at Point a
+[22:34] the definition of the coefficient of
+[22:37] restitution also provides the second
+[22:38] relationship between the final angular
+[22:41] velocity and the of the rod and also the
+[22:44] velocity of the sphere then we could
+[22:47] solve these two equations simultaneously
+[22:49] to find the unknowns
+[22:55] and we found that the negative velocity
+[22:58] is negative value of the velocity of the
+[23:00] sphere after impact means that it
+[23:02] bounces back
+[23:04] to the left after the impact
+[23:07] that's because
+[23:09] we have fairly High uh
+[23:12] value of the coefficient of restitution
+[23:13] if that question restitution is small
+[23:16] enough close to zero then the velocity
+[23:20] will be more towards the positive value
+[23:25] and given the message of the sphere and
+[23:29] the rod it seems reasonable
+[23:32] [Music]

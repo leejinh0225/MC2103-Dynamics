@@ -1,0 +1,210 @@
+YouTube transcript
+Video ID: yD_gLxMUSeM
+Language: en
+Captions: auto-generated
+
+[0:00] [Music]
+[0:04] foreign
+[0:12] [Music]
+[0:22] principle we will do the same thing for
+[0:25] in-person momentum principle
+[0:28] so if we can consider many different
+[0:31] rigid bodies and we can consider the
+[0:34] system of those rigid parties
+[0:37] so motion of several widget parties can
+[0:40] be analyzed by applying the principle of
+[0:43] in-person momentum to each body
+[0:45] separately
+[0:46] and for problems involving no more than
+[0:50] three unknowns
+[0:52] that means for simpler problems it may
+[0:55] be convenient to apply the principle of
+[0:57] in-person momentum to the whole system
+[1:02] okay you'll understand this when you're
+[1:06] actually solving the problems
+[1:10] for each moving part of the system
+[1:13] diagram of the moment should include
+[1:17] momentum vector or the momentum couple
+[1:23] and all internal forces occur in equal
+[1:26] and opposite pairs of the vectors and
+[1:29] that generate impulses which actually
+[1:33] cancels out so we can actually ignore
+[1:35] that
+[1:40] so in practice what you can do is like
+[1:44] this so from the previous problem notice
+[1:47] that the input is acting on a sphere is
+[1:50] equal and opposite to the inputs acting
+[1:54] on the bar
+[1:55] because they're actually uh
+[1:58] interacting each other and we don't
+[2:01] consider displacement or any others
+[2:03] right so so we can take advantage of
+[2:06] this by drawing the in-person momentum
+[2:09] diagram of the entire system
+[2:11] because if you considered entire system
+[2:14] in this case both ball and the bar
+[2:17] together then this in person this
+[2:19] impulse cancels each other
+[2:27] and now the diagram for each system is
+[2:30] this so we have ball and initial
+[2:34] momentum
+[2:35] Emperors in final momentum for the spear
+[2:39] and for the bar we have initial momentum
+[2:43] which is zero for the impulse we
+[2:47] actually have three parts actually one
+[2:49] is this one due to the interaction
+[2:51] between
+[2:53] interaction with the spear and then also
+[2:56] at the pivot point we have X and Y
+[2:58] components
+[3:00] inputs
+[3:02] and as a result we have
+[3:06] non-zero momentum
+[3:13] and here's the diagram for the combined
+[3:15] one
+[3:18] so by combining these two then we can
+[3:21] consider
+[3:22] linear momentum and linear momentum of
+[3:26] power angular momentum of power and due
+[3:29] to the interaction here so they can
+[3:32] actually share this
+[3:35] fourth and they cancel each other and so
+[3:37] all momentum all the impulse we have is
+[3:40] these two and then as a result we have
+[3:44] this
+[3:45] um
+[3:48] linear momentum
+[3:51] both linear and angular and the ball is
+[3:55] actually combined
+[3:56] with the bar now
+[4:03] we can also have a conservation of
+[4:06] angular momentum as we did before
+[4:10] so the moment acting through the scalar
+[4:14] center of gravity
+[4:16] are negligible
+[4:18] so her angular momentum as you can see
+[4:21] here remains constant
+[4:24] so she can adjust her spin rate by
+[4:27] changing her moment of inertia so that
+[4:29] means when she's stretching out her arm
+[4:32] the moment of inertia increases
+[4:35] whereas when she's
+[4:37] shrinking her body
+[4:40] then the moment inertia decreases
+[4:42] then the whole energy is maintained
+[4:46] so that means in other words or energy
+[4:50] maintained in in terms of the working
+[4:52] energy principle or uh or uh
+[4:56] momentum is maintained in terms of
+[4:58] working uh imperson momentum principle
+[5:01] so in that case
+[5:03] these momentum are maintained and so if
+[5:08] this eye is smaller than Omega should
+[5:11] increase
+[5:14] when no external force is act on the
+[5:17] rigid body or a system of rigid bodies
+[5:19] then the system of movement
+[5:22] uh
+[5:24] time equals 1 is equivalent equivalent
+[5:27] to the system at time equals two
+[5:30] so total linear momentum and angular
+[5:33] momentum about any point are conserved
+[5:36] in that case
+[5:38] so we have this expression
+[5:42] another part is this one when the sum of
+[5:45] angular moment angular impulses pass
+[5:47] through
+[5:48] o
+[5:50] okay
+[5:51] then the linear momentum may not be
+[5:54] conserved but still angular momentum
+[5:57] about that point O is conserved so we
+[6:00] have this expression we'll get to this
+[6:02] point when we have some images okay
+[6:06] then two additional equations may be
+[6:08] written by summing X and Y components
+[6:12] of the momenta and may be used to
+[6:15] determine unknowns of linear impulses
+[6:18] okay
+[6:21] when we are considering uh impact or
+[6:24] Collision we can also consider eccentric
+[6:28] impact
+[6:30] for example as you can see here these
+[6:33] two systems Collide at this point but
+[6:36] since this line of impact does not pass
+[6:40] through the center of mass of both
+[6:41] systems in that case we will experience
+[6:44] so these systems will experience some
+[6:47] other rotation
+[6:50] okay
+[6:53] but only in normal Direction their force
+[6:57] uh are the same and the opposite right
+[7:02] what about the energy so During the
+[7:05] period uh when the uh when the contact
+[7:09] is happening
+[7:11] actually some physical components of the
+[7:15] material will deform then we can compute
+[7:18] the inputs due to During the period of
+[7:21] deformation and also During the period
+[7:24] of restitution where the shape recovers
+[7:26] we can also compute the inputs
+[7:30] if these two impulses are the same then
+[7:33] then we're good because all energy is
+[7:35] restored and so energy is conserved and
+[7:39] so we call that a perfectly elastic uh
+[7:43] Collision
+[7:45] but otherwise
+[7:47] if they stick together then it's
+[7:49] perfectly inelastic or plastic but
+[7:52] usually
+[7:55] the situation is in between these two
+[7:57] conditions so we can actually Define
+[8:01] coefficient of restitution
+[8:03] which is you um
+[8:06] between 0 and 1.
+[8:10] and that's defined in this way
+[8:14] and if you know the velocity right
+[8:18] before the contact
+[8:20] in the normal Direction
+[8:22] then
+[8:23] we can use this relationship
+[8:29] so and also the point the velocities are
+[8:32] for the point of impact
+[8:36] and here is some concept question
+[8:39] so we so the same problem with it we saw
+[8:41] before so we have a bar in the bowl
+[8:45] hitting and contacting each other okay
+[8:50] so for the problem that we looked at the
+[8:53] previously uh we looked at previously is
+[8:55] the angular momentum about g-conserved
+[8:57] so angular momentum uh G about G here
+[9:03] is it conserved and the answer is no
+[9:05] because
+[9:09] to have angular momentum conservation we
+[9:12] shouldn't have any impulses or all the
+[9:14] impulses should cancel out
+[9:16] but if we compute the angular moment of
+[9:19] above G then
+[9:21] we actually have this part that's
+[9:24] actually affecting
+[9:26] um
+[9:28] angular momentum
+[9:30] what about
+[9:32] the next one
+[9:35] angular momentum of about point a
+[9:38] the point a is here so in that case all
+[9:41] these forces the uh do not contribute to
+[9:44] the angular momentum because it passed
+[9:45] through the point
+[9:47] the only Force we may see is the the
+[9:50] interaction force in here but they
+[9:51] cancel out so we don't see any uh
+[9:54] impulses contributing to the angular
+[9:57] momentum so then yes the angular
+[9:59] momentum is conserved
+[10:03] what about the linear moment of the
+[10:05] system obviously it's not conserved
+[10:07] right because we have all the first
+[10:10] components there
+[10:12] all right
+[10:13] [Music]
