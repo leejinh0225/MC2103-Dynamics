@@ -163,7 +163,7 @@ for (const page of pages) {
 
   if (/<img\b(?![^>]*\balt=)[^>]*>/i.test(html)) errors.push(`${page}: image without alt`);
   if (/\{\{[A-Z0-9_가-힣]+\}\}/.test(html)) errors.push(`${page}: unresolved placeholder`);
-  if (/(어시스턴트의 이름은|사용자를 [“「][^”」\r\n]+[”」](?:으)?로 대한다)/i.test(html)) errors.push(`${page}: private persona text found`);
+  if (/(어시스턴트의 이름은|사용자를 [“「][^”」\r\n]+[”」](?:으)?로 대한다)/i.test(html)) errors.push(`${page}: editorial instruction found`);
   if (/(학습 목표|자가\s*점검|Learning goals?|Self check)/i.test(html)) errors.push(`${page}: excluded study-planning section found`);
   if (/private-materials/i.test(html)) errors.push(`${page}: private material path found`);
 }
